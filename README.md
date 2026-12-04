@@ -896,7 +896,7 @@ docker compose logs backend
 
 ### 브랜치 변경·업데이트 후 서버 오류 (데이터 초기화)
 
-**증상:** 다른 브랜치에서 실행했다가 `ai-task2`로 바꿨거나 `git pull`로 코드를 업데이트한 뒤, 백엔드 로그에 `Table ... doesn't exist`, `Unknown column`, `SQLSyntaxErrorException` 같은 DB 오류가 나옵니다.
+*증상:* 다른 브랜치에서 실행했다가 `ai-task2`로 바꿨거나 `git pull`로 코드를 업데이트한 뒤, 백엔드 로그에 `Table ... doesn't exist`, `Unknown column`, `SQLSyntaxErrorException` 같은 DB 오류가 나옵니다.
 
 1. 먼저 다시 빌드해 봅니다.
 
