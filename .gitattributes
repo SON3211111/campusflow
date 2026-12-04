@@ -3,3 +3,5 @@
 
 # gradlew는 Linux 컨테이너에서 실행되므로 반드시 LF
 gradlew text eol=lf
+*.sh text eol=lf
+*.sql text eol=lf
